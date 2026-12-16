@@ -66,7 +66,7 @@ const PROGRAMME = [
     slug: 'terminbuch',
     name: 'Terminbuch',
     art: 'Online-Terminbuchung für eine Website',
-    satz: 'Kunden buchen selbst einen freien Termin – rund um die Uhr, ohne Anruf. Sie bekommen '
+    satz: 'Wer einen Termin braucht, sucht sich selbst einen freien aus – rund um die Uhr. Danach kommt '
         + 'sofort eine Bestätigung mit Kalenderdatei und einen Tag vorher eine Erinnerung.',
     punkte: ['Freie Termine selbst buchen', 'Bestätigung, Kalenderdatei, Erinnerung', 'Im Einsatz bei Schritt für Schritt fit'],
     status: 'einsatzbereit',
@@ -119,10 +119,10 @@ const PROGRAMME = [
   {
     slug: 'beauty',
     name: 'Beauty Routine App',
-    art: 'Web-App fürs Handy · mit CozyVibe-Pflegetipps',
+    art: 'Web-App fürs Handy',
     satz: 'Deine Pflege-Routinen für morgens, abends und die ganze Woche zum Abhaken, '
-        + 'dazu deine Beauty-Termine. Gratis, ohne Anmeldung, direkt im Browser, wie eine App am Handy.',
-    punkte: ['Routinen zum Abhaken', 'Termine im Blick', 'Pflegetipps von CozyVibe'],
+        + 'dazu deine Beauty-Termine. Läuft direkt im Browser, wie eine App am Handy.',
+    punkte: ['Routinen zum Abhaken', 'Termine im Blick', 'Sechs Designs zur Auswahl'],
     status: 'online',
     farbe: '#F2A98B',
     icon: 'assets/programme/beauty.png',
@@ -174,8 +174,8 @@ const PROGRAMME = [
     slug: 'trainingsplan',
     name: 'Trainingsplan-Programm',
     art: 'Mac-Programm + Web-App · für Schritt für Schritt fit',
-    satz: 'Baut individuelle Trainingspläne mit eigenen Übungs-Bildern. Der Kunde bekommt '
-        + 'seinen Plan als App aufs Handy.',
+    satz: 'Baut individuelle Trainingspläne mit eigenen Übungs-Bildern. Der fertige '
+        + 'Plan kommt als App aufs Handy.',
     punkte: ['Übungen mit eigenen Bildern', 'Plan als App am Handy', 'Im Einsatz bei Schritt für Schritt fit'],
     status: 'einsatzbereit',
     farbe: '#F0555F',
@@ -291,30 +291,7 @@ const VEREIN = [
    NEUES PROJEKT AUFNEHMEN: einen Block kopieren und anpassen – fertig.
    FERTIG GEWORDEN: hier herausnehmen und oben bei PROGRAMME als Schaufenster eintragen.
    ========================================================================= */
-const IN_ARBEIT = [
-  {
-    slug: 'lagersystem',
-    name: 'Lagersystem mit Barcode',
-    art: 'Handy-App',
-    satz: 'Ware mit dem Handy per Barcode scannen und ein- oder '
-        + 'ausbuchen, getrennt nach Kassa und Automaten. Geplant sind außerdem der Abgleich mit dem '
-        + 'Kassenabschluss und ein Bestellvorschlag.',
-    status: 'inPlanung',
-    symbol: '📦',
-    farbe: '#2DD4BF',
-  },
-  {
-    slug: 'foto-app',
-    name: 'Foto-App',
-    art: 'Mac-Programm · für deine Handyfotos',
-    satz: 'Holt die Fotos vom iPhone auf den Mac, sortiert sie nach Datum und hilft beim Aussortieren '
-        + 'von Doppelten und Verschwommenen. Geplant: Urlaube von selbst erkennen und daraus Alben und '
-        + 'Collagen machen, alles am eigenen Mac.',
-    status: 'inPlanung',
-    symbol: '📸',
-    farbe: '#60A5FA',
-  },
-];
+const IN_ARBEIT = [];
 
 
 /* ============================================================================
@@ -354,7 +331,7 @@ function svg(name, groesse = 14, strich = 1.75) {
    Menschen sonst schwer auseinanderzuhalten. */
 const STATUS = {
   online:        { text: 'Online',        klasse: 'ok',   zeichen: 'haken' },
-  einsatzbereit: { text: 'Einsatzbereit', klasse: 'ok',   zeichen: 'haken' },
+  einsatzbereit: { text: 'Fertig gebaut', klasse: 'ok',   zeichen: 'haken' },
   imEinsatz:     { text: 'Im Einsatz',    klasse: 'ok',   zeichen: 'haken' },
   umgesetzt:    { text: 'Umgesetzt',     klasse: 'soon', zeichen: 'haken' },
   beta:          { text: 'Beta',          klasse: 'beta', zeichen: 'warn'  },
