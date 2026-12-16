@@ -65,7 +65,7 @@ const PROGRAMME = [
   {
     slug: 'terminbuch',
     name: 'Terminbuch',
-    art: 'Online-Terminbuchung · läuft auf deiner Website',
+    art: 'Online-Terminbuchung für eine Website',
     satz: 'Kunden buchen selbst einen freien Termin – rund um die Uhr, ohne Anruf. Sie bekommen '
         + 'sofort eine Bestätigung mit Kalenderdatei und einen Tag vorher eine Erinnerung.',
     punkte: ['Freie Termine selbst buchen', 'Bestätigung, Kalenderdatei, Erinnerung', 'Im Einsatz bei Schritt für Schritt fit'],
@@ -192,8 +192,8 @@ const PROGRAMME = [
     slug: 'belegro',
     name: 'Belegro',
     art: 'Buchhaltungsprogramm · Mac und Windows',
-    satz: 'Für Kleinunternehmer:innen in Österreich: Belege mit KI einlesen, den Kontoauszug abgleichen, '
-        + 'Rechnungen schreiben – und am Monatsende liegen die Unterlagen für dich und deine Steuerberatung bereit.',
+    satz: 'Belege mit KI einlesen, den Kontoauszug abgleichen, '
+        + 'Rechnungen schreiben – und am Monatsende liegt alles geordnet bereit.',
     punkte: ['Belege mit KI-Erkennung einlesen', 'Abgleich mit dem Kontoauszug', 'Rechnungen und E-Rechnungen'],
     status: 'einsatzbereit',
     farbe: '#5AB0D0',
@@ -227,60 +227,45 @@ const PROGRAMME = [
 ];
 
 
-/* ============================================================================
-   AUFTRAGSARBEITEN – stehen ganz oben, gleich nach der Begrüßung
-   ----------------------------------------------------------------------------
-   Seit 14.10.2026 (Robert: „Auftragsarbeiten nach vorne“). Gleiche Felder wie
-   oben, dazu:
-     linkText  Beschriftung des Knopfs zur App (sonst „Zur App“)
-     anfrage   Betreff für den Knopf „Anfrage schreiben“ – erscheint hier
-               immer, auch wenn es einen Link gibt
-     extra     { text, link } – hervorgehobene Zeile unter den Punkten (optional)
-   Die Bilder sind „Hook-Bilder“: echter Bildschirm mit erfundenen Testdaten,
-   gebaut aus robschman programming/schaufenster/hookbilder/.
-   ========================================================================= */
-const AUFTRAEGE = [
+/* Programme für den Verein – stehen oben. Gleiche Felder wie oben. */
+const VEREIN = [
   {
     slug: 'vtw-turnier',
     name: 'VTW Turnierplanung',
-    art: 'Auftragsarbeit für einen Verein',
+    art: 'Für den Volleyballverein VT Wimpassing',
     satz: 'Die ganze Turnierverwaltung an einem Ort: Gruppen, Spielplan, K.-\u2060o.-\u2060Runde und '
         + 'Platzierungsspiele. Jedes Ergebnis steht sofort am Beamer und auf dem Handy der '
         + 'Zuschauer.',
-    punkte: ['Gruppen, K.-\u2060o.-\u2060Baum und Platzierung', 'Live-Anzeige am Beamer mit Durchsagen', 'Zuschauer-Seite fürs Handy, ohne App',
-             'Für jeden Verein umbaubar: Fußball, Tennis & Co., eigenes Design, eigene Spielregeln'],
+    punkte: ['Gruppen, K.-\u2060o.-\u2060Baum und Platzierung', 'Live-Anzeige am Beamer mit Durchsagen', 'Zuschauer-Seite fürs Handy, ohne App'],
     status: 'imEinsatz',
     farbe: '#F6B319',
     icon: 'assets/programme/vtw-turnier.png?v=20261023',
-    bild: 'assets/programme/vtw-turnier-bild.jpg?v=20261023',
+    bild: 'assets/programme/vtw-turnier-bild.jpg?v=s1',
     form: 'quer', hell: false,
     alt: 'VTW Turnierplanung: Beamer-Anzeige mit Gruppentabellen und Ergebnissen, davor ein Handy mit dem Spielplan und dem laufenden Spiel, Schriftzug „Spielstand live“',
     seite: 'programme/vtw-turnier/',
     link: null,
-    anfrage: 'Anfrage: Turnierplanung für meinen Verein',
     hinweis: null,
   },
   {
     slug: 'vtw-training',
     name: 'VTW Training',
-    art: 'Auftragsarbeit für einen Verein',
-    satz: 'Trainings-, Liga- und Turnierplaner für Vereine: Mitglieder sagen mit einem Tippen '
+    art: 'Für den Volleyballverein VT Wimpassing',
+    satz: 'Trainings-, Liga- und Turnierplaner für den Verein: Mitglieder sagen mit einem Tippen '
         + 'zu oder ab, der Trainer sieht sofort, wer kommt. Haupt- und Zusatztraining stehen '
         + 'in einem Plan, Absagen kommen sofort aufs Handy.',
-    punkte: ['Zusagen mit einem Tippen', 'Haupt- und Zusatztraining in einem Plan', 'Erinnerungen und Absagen als Mitteilung',
-             'Für jeden Verein einrichtbar: eigenes Logo, eigene Farben, jede Sportart'],
+    punkte: ['Zusagen mit einem Tippen', 'Haupt- und Zusatztraining in einem Plan', 'Erinnerungen und Absagen als Mitteilung'],
     status: 'imEinsatz',
     farbe: '#F6B319',
     icon: 'assets/programme/vtw-training.png?v=20261023',
-    bild: 'assets/programme/vtw-training-bild.jpg?v=20261023',
+    bild: 'assets/programme/vtw-training-bild.jpg?v=s1',
     form: 'quer', hell: false,
     alt: 'VTW Training: zwei Handys mit Freitagstraining samt Zusatztraining und einem abgesagten Training, Mitteilung „Training abgesagt“, Schriftzug „Wer kommt heute?“',
     seite: 'programme/vtw-training/',
     link: 'https://training.schrittfuerschrittfit.at/vorschau',
     linkText: 'Vorschau ausprobieren',
-    anfrage: 'Anfrage: Trainingsplaner für meinen Verein',
     hinweis: null,
-    extra: { text: 'Mit Erklärvideo von Maskottchen Linus – solche Motion-Graphics-Videos mache ich auch für dich.',
+    extra: { text: 'Mit Erklärvideo von Maskottchen Linus',
              link: 'videos/#erklaervideo' },
   },
 ];
@@ -310,8 +295,8 @@ const IN_ARBEIT = [
   {
     slug: 'lagersystem',
     name: 'Lagersystem mit Barcode',
-    art: 'Handy-App · für kleine Geschäfte',
-    satz: 'Für Trafiken und kleine Geschäfte: Ware mit dem Handy per Barcode scannen und ein- oder '
+    art: 'Handy-App',
+    satz: 'Ware mit dem Handy per Barcode scannen und ein- oder '
         + 'ausbuchen, getrennt nach Kassa und Automaten. Geplant sind außerdem der Abgleich mit dem '
         + 'Kassenabschluss und ein Bestellvorschlag.',
     status: 'inPlanung',
@@ -383,19 +368,6 @@ function sicher(t) {
                   .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 }
 
-/* Die Adresse mit Kopieren-Knopf. Steht unter JEDEM Anfrage-Knopf.
-   Grund: Manche schreiben lieber selbst eine E-Mail, als ein Formular
-   auszufüllen. Ohne diese Zeile gingen genau die Anfragen verloren. */
-function kopierZeile() {
-  return `<p class="rs-copy">
-      <span class="rs-copy__mail">${EMAIL}</span>
-      <button type="button" class="rs-copy__btn" data-kopieren="${EMAIL}"
-              aria-label="${EMAIL} in die Zwischenablage kopieren">
-        ${svg('kopie', 13)}<span class="rs-copy__label">Kopieren</span>
-      </button>
-    </p>`;
-}
-
 /* Das große Bild eines Schaufensters.
    Mit eigener Programm-Seite führt ein Klick dorthin, sonst öffnet sich die Großansicht. */
 function schaufensterBild(p) {
@@ -435,14 +407,7 @@ function schaufensterKnoepfe(p) {
     const art = p.seite ? 'rs-btn--secondary' : 'rs-btn--primary';
     teile.push(`<a class="rs-btn ${art} rs-btn--md" href="${p.link}" target="_blank" rel="noopener noreferrer">${sicher(p.linkText || 'Zur App')} ${svg('extern', 13)}</a>`);
   }
-  const mitAnfrage = !p.link || p.anfrage;          // Auftragsarbeiten: immer mit Anfrage-Knopf
-  if (mitAnfrage) {
-    const art = teile.length ? 'rs-btn--secondary' : 'rs-btn--primary';   // ohne andere Knöpfe: Hauptknopf
-    teile.push(`<a class="rs-btn ${art} rs-btn--md" href="#kontakt" data-anfrage
-        data-thema="${sicher(p.anfrage || 'Anfrage: ' + p.name)}">Anfrage schreiben</a>`);
-  }
-  const kopie = mitAnfrage ? kopierZeile() : '';
-  return `<div class="sf__knoepfe">${teile.join('')}</div>${kopie}`;
+  return `<div class="sf__knoepfe">${teile.join('')}</div>`;
 }
 
 function schaufenster(p) {
@@ -480,11 +445,11 @@ function listeAufbauen() {
   ziel.innerHTML = `<div class="sf-liste">${PROGRAMME.map(schaufenster).join('')}</div>`;
 }
 
-/* Baut die Auftragsarbeiten (oben, Abschnitt „Bereits umgesetzt“) */
-function auftraegeAufbauen() {
-  const ziel = document.getElementById('auftrag-liste');
+/* Baut die Vereinsprogramme  */
+function vereinAufbauen() {
+  const ziel = document.getElementById('verein-liste');
   if (!ziel) return;
-  ziel.innerHTML = `<div class="sf-liste">${AUFTRAEGE.map(schaufenster).join('')}</div>`;
+  ziel.innerHTML = `<div class="sf-liste">${VEREIN.map(schaufenster).join('')}</div>`;
 }
 
 /* Baut die Karten im Abschnitt „In Arbeit“ (Liste IN_ARBEIT oben) */
@@ -708,152 +673,9 @@ function grossansichtAktivieren() {
   });
 }
 
-auftraegeAufbauen();
+vereinAufbauen();
 listeAufbauen();
 inArbeitAufbauen();
 bilderNachladen();          // muss NACH dem Aufbauen laufen - erst dann gibt es die Karten
 kopierKnoepfeAktivieren();
 grossansichtAktivieren();
-
-/* ============================================================================
-   KONTAKTFORMULAR (umgebaut am 22.09.2026)
-
-   Vorher oeffnete das Formular das Mailprogramm des Besuchers (mailto). Wer
-   keines eingerichtet hat — am Handy oder mit Webmail die Regel —, konnte
-   nicht anfragen. Jetzt nimmt ein kleines Programm auf dem eigenen Webspace
-   (All-Inkl, derselbe Server wie webwerkstube.at) die Anfrage entgegen und
-   stellt sie sofort als E-Mail an info@robschman.at zu. Gespeichert wird
-   nichts, ein Formulardienst eines Drittanbieters ist nicht eingebunden.
-   robschman.at liegt auf GitHub Pages und kann selbst kein PHP.
-
-   Ohne JavaScript wird das Formular ganz normal abgeschickt und landet auf
-   danke.html — deshalb stehen action und method auch im HTML.
-   ========================================================================= */
-(function () {
-  'use strict';
-
-  const MEINE_EMAIL = 'info@robschman.at';
-  const ENDPUNKT = 'https://webwerkstube.at/anfrage-robschman.php';
-
-  /* kopf ist optional: steht fett in einer eigenen Zeile darueber ("Danke!").
-     Bewusst ueber Textknoten statt innerHTML zusammengesetzt. */
-  function melden(text, art, kopf) {
-    const feld = document.getElementById('hinweis-anfrage');
-    if (!feld) return;
-    feld.textContent = '';
-    if (kopf) {
-      const stark = document.createElement('strong');
-      stark.textContent = kopf;
-      feld.appendChild(stark);
-      feld.appendChild(document.createElement('br'));
-    }
-    feld.appendChild(document.createTextNode(text));
-    feld.style.whiteSpace = 'pre-line'; /* je Satz eine Zeile (Robert, 30.10.2026) */
-    feld.className = 'rs-form__hinweis rs-form__hinweis--' + art;
-    feld.setAttribute('data-an', '1');
-  }
-
-  function istEmail(wert) {
-    return /^[^\s@]+@[^\s@]+\.[a-zA-Z]{2,}$/.test(String(wert).trim());
-  }
-
-  const formular = document.getElementById('form-anfrage');
-  if (!formular) return;
-
-  /* Zeitstempel beim Laden. Der Server verwirft, was in weniger als vier
-     Sekunden abgeschickt wird — so schnell tippt kein Mensch, nur ein Automat. */
-  const zeitfeld = document.getElementById('f-t0');
-  function zeitSetzen() {
-    if (zeitfeld) zeitfeld.value = String(Math.floor(Date.now() / 1000));
-  }
-  zeitSetzen();
-
-  /* Die Knöpfe „Anfrage schreiben", „Projekt anfragen" und „Wunsch äußern"
-     springen seit 22.09.2026 hierher, statt das Mailprogramm zu öffnen — sonst
-     hätten wir genau das Problem zurück, das das Formular gerade gelöst hat.
-     Steht ein Thema am Knopf, kommt es als erste Zeile ins Nachrichtenfeld. */
-  document.addEventListener('click', function (ereignis) {
-    const knopf = ereignis.target.closest('a[data-anfrage]');
-    if (!knopf) return;
-    /* Selbst scrollen statt den Sprung auf #kontakt zu nehmen: Der Anker steht
-       bei der Überschrift, das Formular begann darunter knapp außerhalb des
-       Bildschirms. Ohne JavaScript bleibt der Anker als Rückfall. */
-    ereignis.preventDefault();
-    formular.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    const thema = knopf.getAttribute('data-thema') || '';
-    const nachricht = formular.elements.nachricht;
-    if (thema && nachricht && !nachricht.value.trim()) {
-      nachricht.value = thema + '\n\n';
-    }
-    /* Kurz warten, damit der Sprung zuerst läuft. preventScroll verhindert,
-       dass der Browser danach ein zweites Mal springt. */
-    setTimeout(function () {
-      /* Sicherheitsnetz: Kommt das sanfte Scrollen nicht an (abgebrochen,
-         „Bewegung reduzieren", alter Browser), hart nachziehen. */
-      const sicht = formular.getBoundingClientRect();
-      if (sicht.top < 0 || sicht.top > window.innerHeight - 120) {
-        formular.scrollIntoView({ behavior: 'auto', block: 'center' });
-      }
-      const leerName = !formular.elements.name.value.trim();
-      const ziel = leerName ? formular.elements.name : (nachricht || formular.elements.name);
-      try { ziel.focus({ preventScroll: true }); } catch (e) { ziel.focus(); }
-      if (nachricht && nachricht.value) {
-        try { nachricht.selectionStart = nachricht.selectionEnd = nachricht.value.length; } catch (e) {}
-      }
-    }, 700);
-  });
-
-  formular.addEventListener('submit', async function (ereignis) {
-    ereignis.preventDefault();
-
-    const pflicht = formular.querySelectorAll('[required]');
-    for (const feld of pflicht) {
-      if (!feld.value.trim()) {
-        feld.focus();
-        melden('Bitte füll noch alle Felder aus.', 'fehler');
-        return;
-      }
-    }
-    if (!istEmail(formular.elements.email.value)) {
-      formular.elements.email.focus();
-      melden('Die E-Mail-Adresse sieht nicht richtig aus. Bitte noch einmal prüfen.', 'fehler');
-      return;
-    }
-
-    const knopf = formular.querySelector('button[type="submit"]');
-    const knopfText = knopf ? knopf.textContent : '';
-    if (knopf) { knopf.disabled = true; knopf.textContent = 'Wird gesendet …'; }
-
-    let status = 'fehler';
-    try {
-      const antwort = await fetch(ENDPUNKT, {
-        method: 'POST',
-        headers: { 'X-Anfrage': 'fetch' },
-        body: new FormData(formular)
-      });
-      let daten = null;
-      try { daten = await antwort.json(); } catch (e) { daten = null; }
-      status = (daten && daten.status) ? daten.status : (antwort.ok ? 'ok' : 'fehler');
-    } catch (fehler) {
-      /* Kein Netz, Skript blockiert oder der Server antwortet nicht: ganz
-         normal abschicken. Dann uebernimmt der Server und leitet auf
-         danke.html weiter — die Anfrage geht nicht verloren. */
-      formular.submit();
-      return;
-    }
-
-    if (knopf) { knopf.disabled = false; knopf.textContent = knopfText; }
-
-    if (status === 'ok') {
-      formular.reset();
-      zeitSetzen();
-      melden('Danke, die Anfrage ist bei mir angekommen.\n'
-        + 'Ich melde mich per E-Mail, meist noch am selben Tag.', 'ok');
-    } else if (status === 'spam') {
-      melden('Das ging sehr schnell — bitte schick die Anfrage gleich noch einmal ab.', 'fehler');
-    } else {
-      melden('Das hat leider nicht geklappt, deine Eingaben stehen noch im Formular.\n'
-        + 'Schreib mir bitte direkt an ' + MEINE_EMAIL + '.', 'fehler');
-    }
-  });
-})();

@@ -4,131 +4,196 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>robschman programming&nbsp;— Kaufen. Mieten. Oder machen lassen.</title>
-<meta name="description" content="Kleine, nützliche Programme für Vereine, kleine Betriebe und Privatpersonen: Buchhaltung, Aktien-Screener, Diktier-Werkzeug, Turnierverwaltung. Fertig zum Kaufen, monatlich zum Mieten oder eigens für dich gebaut.">
+<title>robschman programming — selbst gebaute Programme</title>
+<meta name="description" content="Kleine, nützliche Programme für den Alltag, selbst ausgedacht und selbst geschrieben von Robert Thalhammer aus Ternitz. Ein Blick auf das, was entstanden ist.">
 <meta name="author" content="Robert Thalhammer">
 <meta name="theme-color" content="#0B0B0B">
 
-<!-- Vorschau in WhatsApp, Facebook, LinkedIn ... -->
 <meta property="og:type" content="website">
 <meta property="og:locale" content="de_AT">
 <meta property="og:site_name" content="robschman">
 <meta property="og:url" content="https://robschman.at/">
-<meta property="og:title" content="robschman programming&nbsp;— Kaufen. Mieten. Oder machen lassen.">
-<meta property="og:description" content="Kleine, nützliche Programme für Vereine, kleine Betriebe und Privatpersonen. Mehrere davon sind heute im Einsatz.">
-<meta property="og:image" content="https://robschman.at/assets/og-image.png">
+<meta property="og:title" content="robschman programming — selbst gebaute Programme">
+<meta property="og:description" content="Kleine, nützliche Programme für den Alltag, selbst ausgedacht und selbst geschrieben von Robert Thalhammer aus Ternitz. Ein Blick auf das, was entstanden ist.">
+<meta property="og:image" content="https://robschman.at/assets/og-image.png?v=20261216">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="robschman&nbsp;— Kaufen. Mieten. Oder machen lassen.">
+<meta property="og:image:alt" content="robschman programming: Ausgedacht. Gebaut. Im Einsatz.">
 <meta name="twitter:card" content="summary_large_image">
 
-<!-- Symbole fuer Browser-Tab und Home-Bildschirm -->
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
-<!-- Grosses PNG zusaetzlich: Google verlangt fuer das Favicon in den Suchergebnissen
-     mindestens 48 Pixel. Die 32er-Fassung allein ist Google zu klein, deshalb bekommt
-     es hier auch das 180er angeboten (18.08.2026). -->
 <link rel="icon" href="assets/apple-touch-icon.png" sizes="180x180" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="manifest" href="manifest.json">
 
 <link rel="canonical" href="https://robschman.at/">
 
-<!-- Die Schriften liegen lokal und werden vorab geladen, damit beim ersten
-     Aufbau nichts nachspringt. Nichts wird von Google geholt. -->
 <link rel="preload" href="assets/fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
-<!-- =====================================================================
-     STRUKTURIERTE DATEN (JSON-LD)&nbsp;— eingefügt 18.08.2026
-     ---------------------------------------------------------------------
-     Unsichtbar. Sagt Google, Bing und den KI-Suchmaschinen in Maschinenform,
-     wer hier was anbietet. Genau daraus bauen ChatGPT, Perplexity und Googles
-     KI-Antworten ihre Aussagen&nbsp;— ohne diesen Block müssen sie raten.
-
-     PFLEGE: Die Programmliste steht doppelt&nbsp;— sichtbar in js/script.js, in
-     Maschinenform hier. Kommt ein Programm dazu oder weg, BEIDE Stellen
-     ändern, sonst widersprechen sich Seite und Datenblock.
-
-     Keine Straßenanschrift: Die steht im Impressum, wo sie hingehört.
-     ===================================================================== -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "ProfessionalService",
-      "@id": "https://robschman.at/#anbieter",
-      "name": "robschman programming",
-      "alternateName": "robschman",
-      "slogan": "Kaufen. Mieten. Oder machen lassen.",
-      "description": "Kleine, nützliche Programme für Vereine, kleine Betriebe und Privatpersonen — fertig zum Kaufen, monatlich zum Mieten oder eigens gebaut. Mehrere davon sind bereits im täglichen Einsatz.",
+      "@type": "WebSite",
+      "@id": "https://robschman.at/#website",
       "url": "https://robschman.at/",
-      "email": "info@robschman.at",
-      "image": "https://robschman.at/assets/og-image.png",
+      "name": "robschman programming",
+      "description": "Kleine, nützliche Programme für den Alltag, selbst ausgedacht und selbst geschrieben von Robert Thalhammer aus Ternitz. Ein Blick auf das, was entstanden ist.",
       "inLanguage": "de-AT",
-      "founder": { "@id": "https://robschman.at/#robert" },
-      "provider": { "@id": "https://robschman.at/#robert" },
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Ternitz",
-        "postalCode": "2630",
-        "addressRegion": "Niederösterreich",
-        "addressCountry": "AT"
-      },
-      "areaServed": { "@type": "Country", "name": "Österreich" },
-      "serviceType": [
-        "Softwareentwicklung",
-        "Individualsoftware für kleine Betriebe und Vereine",
-        "Mac-Programme",
-        "Web-Anwendungen",
-        "iPhone-Apps"
-      ],
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "Programme",
-        "itemListElement": [
-          { "@type": "Offer", "itemOffered": { "@type": "SoftwareApplication", "name": "Belegro", "applicationCategory": "FinanceApplication", "operatingSystem": "macOS", "description": "Buchhaltungsprogramm: Belege ablegen, sortiert nach Monat und Kategorie, Abgleich mit dem Kontoauszug, Rechnungen und Aufbereitung für den Steuerberater. Keine Steuerberatung." } },
-          { "@type": "Offer", "itemOffered": { "@type": "SoftwareApplication", "name": "Blitztext", "applicationCategory": "BusinessApplication", "operatingSystem": "macOS", "description": "Diktier-Werkzeug für den Mac: sprechen statt tippen." } },
-          { "@type": "Offer", "itemOffered": { "@type": "SoftwareApplication", "name": "ToDo Sidebar", "applicationCategory": "BusinessApplication", "operatingSystem": "macOS", "description": "Aufgabenliste, die immer am Bildschirmrand mitläuft." } },
-          { "@type": "Offer", "itemOffered": { "@type": "SoftwareApplication", "name": "US Aktien Screener", "applicationCategory": "FinanceApplication", "operatingSystem": "Web", "url": "https://us-aktien-screener.com/", "description": "Filtert rund 585 Aktien des S&P 500 nach fünf Kennzahlen. Keine Anlageberatung." } },
-          { "@type": "Offer", "itemOffered": { "@type": "SoftwareApplication", "name": "Beauty Routine App", "applicationCategory": "LifestyleApplication", "operatingSystem": "Web", "url": "https://beautyroutine.app/", "description": "Web-App fürs Handy für die tägliche Pflegeroutine, mit Pflegetipps von CozyVibe." } },
-          { "@type": "Offer", "itemOffered": { "@type": "SoftwareApplication", "name": "EÜH-Antragsassistent", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "url": "https://fussfessel-hilfe.at/", "description": "Mehrsprachiger Assistent für den Antrag auf elektronisch überwachten Hausarrest. Keine Rechtsberatung." } },
-          { "@type": "Offer", "itemOffered": { "@type": "SoftwareApplication", "name": "VTW Training", "applicationCategory": "SportsApplication", "operatingSystem": "Web", "description": "Auftragsarbeit: Trainings-, Liga- und Turnierplaner für Vereine – Zusagen mit einem Tippen, Haupt- und Zusatztraining, Erinnerungen." } },
-          { "@type": "Offer", "itemOffered": { "@type": "SoftwareApplication", "name": "Terminbuch", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "description": "Online-Terminbuchung für die eigene Website: freie Termine selbst buchen, mit Bestätigung, Kalenderdatei und Erinnerung." } },
-          { "@type": "Offer", "itemOffered": { "@type": "SoftwareApplication", "name": "Trainingsplan-Programm", "applicationCategory": "HealthApplication", "operatingSystem": "macOS, Web", "description": "Individuelle Trainingspläne mit eigenen Übungs-Bildern, beim Kunden als App am Handy." } },
-          { "@type": "Offer", "itemOffered": { "@type": "SoftwareApplication", "name": "Einkauf", "applicationCategory": "LifestyleApplication", "operatingSystem": "Web, iOS, iPadOS, macOS", "description": "Gemeinsame Einkaufsliste für iPhone, Küchen-iPad und Mac, nach Geschäft sortiert, auch ohne Empfang." } },
-          { "@type": "Offer", "itemOffered": { "@type": "SoftwareApplication", "name": "MyKalender", "applicationCategory": "ProductivityApplication", "operatingSystem": "Web, iOS, macOS", "description": "Der Apple-Kalender auf einen Blick am iPhone und am Mac-Schreibtisch: zwei Wochen, drei Monate oder das ganze Jahr, verschlüsselt mit Passwort." } },
-          { "@type": "Offer", "itemOffered": { "@type": "SoftwareApplication", "name": "VTW Turnierplanung", "applicationCategory": "BusinessApplication", "description": "Auftragsarbeit: vollständige Turnierverwaltung, seit mehreren Turnieren im Einsatz." } }
-        ]
+      "publisher": {
+        "@id": "https://robschman.at/#robert"
       }
     },
     {
       "@type": "Person",
       "@id": "https://robschman.at/#robert",
       "name": "Robert Thalhammer",
-      "jobTitle": "Softwareentwickler",
-      "email": "info@robschman.at",
       "url": "https://robschman.at/",
-      "knowsLanguage": "de",
-      "knowsAbout": [
-        "Individualsoftware für kleine Betriebe",
-        "Vereinssoftware",
-        "Mac-Programme",
-        "Web-Anwendungen",
-        "iPhone-Apps",
-        "Belegverwaltung und Buchhaltungswerkzeuge",
-        "Aktienanalyse-Werkzeuge"
-      ]
+      "knowsLanguage": "de"
     },
     {
-      "@type": "WebSite",
-      "@id": "https://robschman.at/#website",
-      "url": "https://robschman.at/",
-      "name": "robschman programming",
-      "inLanguage": "de-AT",
-      "publisher": { "@id": "https://robschman.at/#anbieter" }
+      "@type": "ItemList",
+      "name": "Programme",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "Belegro",
+            "applicationCategory": "FinanceApplication",
+            "operatingSystem": "macOS",
+            "description": "Buchhaltungsprogramm: Belege ablegen, sortiert nach Monat und Kategorie, Abgleich mit dem Kontoauszug, Rechnungen und Aufbereitung für den Steuerberater. Keine Steuerberatung."
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "Blitztext",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "macOS",
+            "description": "Diktier-Werkzeug für den Mac: sprechen statt tippen."
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "ToDo Sidebar",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "macOS",
+            "description": "Aufgabenliste, die immer am Bildschirmrand mitläuft."
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "US Aktien Screener",
+            "applicationCategory": "FinanceApplication",
+            "operatingSystem": "Web",
+            "url": "https://us-aktien-screener.com/",
+            "description": "Filtert rund 585 Aktien des S&P 500 nach fünf Kennzahlen. Keine Anlageberatung."
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "Beauty Routine App",
+            "applicationCategory": "LifestyleApplication",
+            "operatingSystem": "Web",
+            "url": "https://beautyroutine.app/",
+            "description": "Web-App fürs Handy für die tägliche Pflegeroutine, mit Pflegetipps von CozyVibe."
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "EÜH-Antragsassistent",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "Web",
+            "url": "https://fussfessel-hilfe.at/",
+            "description": "Mehrsprachiger Assistent für den Antrag auf elektronisch überwachten Hausarrest. Keine Rechtsberatung."
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "VTW Training",
+            "applicationCategory": "SportsApplication",
+            "operatingSystem": "Web",
+            "description": "Trainings-, Liga- und Turnierplaner für Vereine – Zusagen mit einem Tippen, Haupt- und Zusatztraining, Erinnerungen."
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "Terminbuch",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "Web",
+            "description": "Online-Terminbuchung für die eigene Website: freie Termine selbst buchen, mit Bestätigung, Kalenderdatei und Erinnerung."
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "Trainingsplan-Programm",
+            "applicationCategory": "HealthApplication",
+            "operatingSystem": "macOS, Web",
+            "description": "Individuelle Trainingspläne mit eigenen Übungs-Bildern, beim Kunden als App am Handy."
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "Einkauf",
+            "applicationCategory": "LifestyleApplication",
+            "operatingSystem": "Web, iOS, iPadOS, macOS",
+            "description": "Gemeinsame Einkaufsliste für iPhone, Küchen-iPad und Mac, nach Geschäft sortiert, auch ohne Empfang."
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "MyKalender",
+            "applicationCategory": "ProductivityApplication",
+            "operatingSystem": "Web, iOS, macOS",
+            "description": "Der Apple-Kalender auf einen Blick am iPhone und am Mac-Schreibtisch: zwei Wochen, drei Monate oder das ganze Jahr, verschlüsselt mit Passwort."
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "VTW Turnierplanung",
+            "applicationCategory": "BusinessApplication",
+            "description": "vollständige Turnierverwaltung, seit mehreren Turnieren im Einsatz."
+          }
+        }
+      ]
     }
   ]
 }
@@ -136,17 +201,6 @@
 
 <link rel="stylesheet" href="css/styles.css?v=20261026a">
 
-<!-- Begrüßung für Besucher aus der VTW-Turnierplanung.
-     Ruft jemand die Seite mit  robschman.at/?von=vtw  auf, bekommt der
-     Referenzblock eine persönliche Überschrift statt der allgemeinen.
-
-     Warum das Skript hier oben steht und nicht unten bei den anderen:
-     Es muss laufen, BEVOR der Browser das erste Mal zeichnet. Sonst sähe
-     man kurz die falsche Überschrift aufblitzen. Es setzt nur eine Klasse,
-     alles Weitere macht das Stylesheet.
-
-     Es wird nichts gespeichert, nichts gezählt und nichts weitergegeben —
-     die Seite schaut nur nach, was in der Adresszeile steht. -->
 <script>
   try {
     // "startsWith" statt "===": Die Turnier-APP verlinkt mit ?von=vtw,
@@ -161,12 +215,8 @@
 
 <body>
 
-<!-- Erste Station bei Tastaturbedienung: sichtbar, sobald man Tab drueckt -->
 <a class="u-skip" href="#inhalt">Zum Inhalt springen</a>
 
-<!-- =====================================================================
-     1&nbsp;— KOPFZEILE (bleibt beim Scrollen oben)
-     ===================================================================== -->
 <header class="rs-header">
   <div class="rs-header__in">
     <a class="rs-wm rs-wm--md" href="#top" aria-label="robschman&nbsp;— zum Seitenanfang">robschman<span
@@ -175,22 +225,14 @@
       <a class="rs-header__link rs-header__link--breit" href="#programme">Programme</a>
       <a class="rs-header__link rs-header__link--breit rs-header__link--ia" href="#in-arbeit">In Arbeit</a>
       <a class="rs-header__link" href="videos/">Videos</a>
-      <a class="rs-btn rs-btn--primary rs-btn--sm" href="#kontakt">Schreib mir</a>
+      <a class="rs-header__link" href="#ueber">Über mich</a>
     </nav>
   </div>
 </header>
 
 <main id="inhalt">
 
-  <!-- ===================================================================
-       2&nbsp;— HERO
-       Seit 21.08.2026 keine Vorschau mehr: Der Hinweis "kommt bald" ist weg, der
-       Warteknopf ist ein Anfrage-Knopf. Statt eines Versprechens steht hier eine
-       Tatsache.
-       =================================================================== -->
   <section id="top" class="cs-hero cs-hero--buehne">
-    <!-- Neu 21.10.2026 (Robert: „neuer Pep, mit Programm/App“): links die Botschaft wie bisher, rechts der Kurzfilm
-         „Von der Idee zum Programm“ (schaufenster/hero-film, 12 s Schleife ohne Ton), darunter alle Programm-Symbole. -->
     <div class="u-container">
       <div class="cs-hero__raster">
         <div class="cs-hero__links">
@@ -199,58 +241,31 @@
                  stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="m4 17 6-6-6-6"/><path d="M12 19h8"/>
             </svg>
-            Softwareentwicklung · Ternitz, Niederösterreich
+            Programme aus Ternitz, Niederösterreich
           </p>
 
           <div class="cs-hero__wm">
             <h1 class="rs-wm rs-wm--xl">robschman<span class="rs-wm__dot" aria-hidden="true">_</span><span class="rs-wm__sub">programming</span></h1>
           </div>
 
-          <p class="rs-claim rs-claim--lg rs-claim--stack cs-hero__claim">
-            <span class="rs-claim__part">Kaufen<span class="rs-claim__dot">.</span></span><span
-                  class="rs-claim__part">Mieten<span class="rs-claim__dot">.</span></span><span
-                  class="rs-claim__part">Oder machen lassen<span class="rs-claim__dot">.</span></span>
-          </p>
+          <p class="rs-claim rs-claim--lg rs-claim--stack cs-hero__claim"><span class="rs-claim__part">Ausgedacht<span class="rs-claim__dot">.</span></span><span class="rs-claim__part">Gebaut<span class="rs-claim__dot">.</span></span><span class="rs-claim__part">Im Einsatz<span class="rs-claim__dot">.</span></span></p>
 
-          <p class="u-lead cs-hero__lead">
-            Kleine, nützliche Programme für Vereine, kleine Betriebe und alle, die ein konkretes
-            Alltagsproblem haben&nbsp;— fertig zum Kaufen, monatlich zum Mieten oder eigens für dich gebaut.
-          </p>
+          <p class="u-lead cs-hero__lead">Kleine, nützliche Programme für den Alltag, die ich selbst geschrieben habe. Hier zeige ich, was dabei entstanden&nbsp;ist.</p>
 
           <div class="cs-hero__actions">
             <a class="rs-btn rs-btn--primary rs-btn--lg" href="#programme">Programme ansehen</a>
-
-            <!-- Führt zum Anfrage-Formular ganz unten (22.09.2026; vorher öffnete der Knopf
-                 das Mailprogramm). Die Adresse darunter bleibt als Rückfall für alle,
-                 die lieber selbst eine E-Mail schreiben. -->
-            <div>
-              <a class="rs-btn rs-btn--secondary rs-btn--lg"
-                 href="#kontakt" data-anfrage>Anfrage schreiben</a>
-              <p class="rs-copy" style="margin-top:var(--sp-2)">
-                <span class="rs-copy__mail">info@robschman.at</span>
-                <button type="button" class="rs-copy__btn" data-kopieren="info@robschman.at"
-                        aria-label="info@robschman.at in die Zwischenablage kopieren">
-                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                       stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M9 11a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2z"/>
-                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
-                  </svg>
-                  <span class="rs-copy__label">Kopieren</span>
-                </button>
-              </p>
-            </div>
+            <a class="rs-btn rs-btn--secondary rs-btn--lg" href="videos/">Videos ansehen</a>
           </div>
         </div>
 
         <figure class="cs-hero__film">
-          <div class="cs-hero__rahmen">
-            <video id="hero-film" muted loop playsinline autoplay preload="metadata" width="960" height="720"
-                   poster="assets/hero/idee-zum-programm.jpg"
-                   aria-label="Kurzfilm: Du hast eine Idee, schreibst oder rufst an, ich baue dein Programm – und es läuft.">
-              <source src="assets/hero/idee-zum-programm.mp4" type="video/mp4">
+          <div class="cs-hero__rahmen" style="aspect-ratio:16/9">
+            <video id="hero-film" muted loop playsinline autoplay preload="metadata" width="1920" height="1080"
+                   poster="programme/einkauf/poster.jpg?v=s1" aria-label="Kurzfilm zur Einkaufs-App">
+              <source src="programme/einkauf/film.mp4?v=s1" type="video/mp4">
             </video>
           </div>
-          <figcaption>Von der Idee zum fertigen Programm&nbsp;— <b>in vier Schritten.</b></figcaption>
+          <figcaption>Die Einkaufsliste für zu Hause&nbsp;— <b>eines meiner Programme.</b></figcaption>
         </figure>
       </div>
 
@@ -282,75 +297,51 @@
   </section>
 
 
-  <!-- ===================================================================
-       3&nbsp;— BEREITS UMGESETZT (Referenz, bewusst außerhalb des Karten-Rasters)
-       ---------------------------------------------------------------
-       Steht ABSICHTLICH gleich nach dem Hero: Die VTW Turnierplanung ist die
-       erste App, die auf diese Seite verlinkt. Wer von dort kommt, soll sein
-       eigenes Programm sofort wiedererkennen, ohne scrollen zu müssen.
-       =================================================================== -->
   <section id="referenz" class="cs-sec">
     <div class="u-container">
 
-      <!-- ZWEI ÜBERSCHRIFTEN, es wird immer nur EINE angezeigt.
-           Standard: für alle normalen Besucher.
-           Die zweite erscheint nur, wenn die Adresse ?von=vtw enthält —
-           also bei Leuten, die aus der Turnierplanungs-App herkommen.
-           Welche gezeigt wird, entscheidet die Regel in css/styles.css,
-           gesteuert vom kurzen Skript oben im Kopf der Seite. -->
       <header class="rs-sh cs-ref__standard">
         <p class="rs-sh__eyebrow"><span class="rs-sh__rule" aria-hidden="true"></span>Bereits umgesetzt</p>
-        <h2 class="rs-sh__title">Zwei Auftragsarbeiten, <br class="u-br-eng">die laufen</h2>
-        <p class="rs-sh__sub">Für den Volleyballverein VT Wimpassing gebaut und dort im Einsatz.</p>
+        <h2 class="rs-sh__title">Zwei Programme <br class="u-br-eng">für den Verein</h2>
+        <p class="rs-sh__sub">Geschrieben für den Volleyballverein VT Wimpassing und dort im Einsatz.</p>
       </header>
 
       <header class="rs-sh cs-ref__vtw">
         <p class="rs-sh__eyebrow"><span class="rs-sh__rule" aria-hidden="true"></span>Bereits umgesetzt</p>
         <h2 class="rs-sh__title">Du kommst von der Turnierplanung?</h2>
-        <p class="rs-sh__sub">Die habe ich gebaut, genauso wie VTW Training. Weiter unten siehst du, was sonst noch geht.</p>
+        <p class="rs-sh__sub">Die habe ich gebaut, genauso wie VTW Training. Weiter unten siehst du, was ich sonst noch gebaut habe.</p>
       </header>
 
-      <!-- Die Auftragsarbeiten baut js/script.js aus der Liste AUFTRAEGE
-           (gleiches Schaufenster wie bei den Programmen weiter unten). -->
-      <div id="auftrag-liste"></div>
+      <div id="verein-liste"></div>
     </div>
   </section>
 
 
-  <!-- ===================================================================
-       4&nbsp;— KURZ-ERKLÄRUNG: was robschman ist
-       =================================================================== -->
   <section id="was" class="cs-sec cs-sec--raised">
     <div class="u-container">
-      <!-- Robert, 21.10.2026: „sehr unauffällig dazwischen“ → eigener Kasten mit grünem Rahmen -->
       <div class="cs-explain cs-explain--box">
         <div>
           <p class="cs-explain__kicker">Was ich mache</p>
-          <p class="cs-explain__text"><span
-            class="rs-wm rs-wm--inline">robschman<span class="rs-wm__dot" aria-hidden="true">_</span></span>
-            baut <b>kleine Programme</b>, die ein <b>konkretes Problem</b> lösen: Auswertungen,
-            Automatisierungen, Web- und iPhone-Apps. Kein Agentur-Aufwand, keine Monatsprojekte&nbsp;—
-            <b>ein Werkzeug, das ab dem ersten Tag Arbeit abnimmt.</b>
-          </p>
+          <p class="cs-explain__text"><span class="rs-wm rs-wm--inline">robschman<span class="rs-wm__dot" aria-hidden="true">_</span></span> steht für <b>kleine Programme</b>, die ein <b>konkretes Problem</b> lösen. Die meisten habe ich geschrieben, weil ich sie <b>selbst gebraucht</b>&nbsp;habe.</p>
         </div>
         <ul class="cs-explain__list">
           <li>
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                  stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M20 6 9 17l-5-5"/></svg>
-            <span><b>Kaufen</b>&nbsp;— einmal zahlen, dann gehört es dir. Den Zugang gebe ich dir frei.</span>
+            <span><b>Mac-Programme</b>&nbsp;— kleine Helfer, die am Bildschirm mitlaufen.</span>
           </li>
           <li>
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                  stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M20 6 9 17l-5-5"/></svg>
-            <span><b>Mieten</b>&nbsp;— dasselbe Programm im Monatsabo.</span>
+            <span><b>Web-Apps</b>&nbsp;— laufen am Handy, am Tablet und am&nbsp;Computer.</span>
           </li>
           <li>
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                  stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M20 6 9 17l-5-5"/></svg>
-            <span><b>Machen lassen</b>&nbsp;— etwas Eigenes, auf Anfrage gebaut.</span>
+            <span><b>Kurzfilme</b>&nbsp;— zeigen, wie ein Programm&nbsp;funktioniert.</span>
           </li>
         </ul>
       </div>
@@ -358,98 +349,69 @@
   </section>
 
 
-  <!-- ===================================================================
-       5&nbsp;— PRODUKTVORSCHAU
-       Die Schaufenster baut js/script.js aus der Liste PROGRAMME.
-       Willst du etwas ändern: dorthin, nicht hierher.
-       =================================================================== -->
   <section id="programme" class="cs-sec">
     <div class="u-container">
       <header class="rs-sh">
         <p class="rs-sh__eyebrow"><span class="rs-sh__rule" aria-hidden="true"></span>Programme</p>
         <h2 class="rs-sh__title">Das ist schon da</h2>
         <p class="rs-sh__sub">
-          Drei davon sind öffentlich im Netz, die übrigen sind täglich im Einsatz.
-          Wenn eines fast zu deinem Fall passt, baue ich es auf dich um&nbsp;— sag mir einfach, welches.
+          Jedes mit eigener Seite, Kurzfilm und Bildern. Die Daten auf den Bildern sind&nbsp;erfunden.
         </p>
       </header>
 
-      <!-- Hier hinein setzt das Skript die drei Gruppen mit ihren Karten -->
       <div id="programm-liste"></div>
 
       <noscript>
         <p class="cs-noscript">
-          Für die Programmliste braucht es JavaScript. Schreib mir einfach an
-          <a href="mailto:info@robschman.at">info@robschman.at</a>&nbsp;— ich schicke dir gern eine
-          Übersicht per E-Mail.
+          Für die Programmliste braucht es JavaScript. Bitte JavaScript einschalten, dann erscheinen die Programme hier.
         </p>
       </noscript>
     </div>
   </section>
 
 
-  <!-- ===================================================================
-       5a — IN ARBEIT (seit 26.10.2026)
-       Robert: „dass immer die neuesten Projekte kurz angeschnitten werden,
-       was in Arbeit momentan ist“. Die Karten baut js/script.js aus der
-       Liste IN_ARBEIT. Willst du etwas ändern: dorthin, nicht hierher.
-       =================================================================== -->
   <section id="in-arbeit" class="cs-sec ia-sec">
     <div class="u-container">
       <header class="rs-sh">
         <p class="rs-sh__eyebrow"><span class="rs-sh__rule" aria-hidden="true"></span>In Arbeit</p>
         <h2 class="rs-sh__title">Daran baue ich gerade</h2>
         <p class="rs-sh__sub">
-          Neue Programme, die gerade entstehen. Klingt eines nach deinem Problem? Schreib mir,
-          dann fließen deine Wünsche gleich mit ein.
+          Neue Programme, die gerade&nbsp;entstehen.
         </p>
       </header>
 
-      <!-- Hier hinein setzt das Skript die Karten -->
       <div id="in-arbeit-liste"></div>
 
-      <div class="ia-schluss">
-        <p>Du brauchst etwas Ähnliches oder hast selbst eine Idee für ein Programm?</p>
-        <a class="rs-btn rs-btn--secondary rs-btn--md" href="#kontakt" data-anfrage
-           data-thema="Anfrage: Programm in Arbeit">Anfrage schreiben</a>
-      </div>
+      
     </div>
   </section>
 
 
-  <!-- ===================================================================
-       5b — VIDEOS & PRÄSENTATIONEN (eigener Bereich seit 15.10.2026)
-       Robert: Werbespots, Erklärvideos, Videoclips und Präsentationen als
-       eigene Dienstleistung zeigen. Die Seite dazu liegt in videos/.
-       =================================================================== -->
   <section id="videos" class="cs-sec cs-sec--raised">
     <div class="u-container">
-      <!-- Kachel im selben Rahmen wie die Programm-Schaufenster (Robert 15.10.: „so wie die anderen in so einer Kachel“) -->
       <div class="kachel kachel--videos">
         <div class="kachel__text">
           <header class="rs-sh" style="margin-bottom:0">
             <p class="rs-sh__eyebrow"><span class="rs-sh__rule" aria-hidden="true"></span>Videos &amp; Präsentationen</p>
-            <h2 class="rs-sh__title">Dein Angebot.<br>In Bewegung.</h2>
-            <p class="rs-sh__sub">Werbespots, Erklärvideos, kurze Clips für Social Media und Präsentationen –
-              so wie die Filme auf dieser Seite. Auch für dein Programm, deinen Verein oder deine Dienstleistung.</p>
+            <h2 class="rs-sh__title">Programme.<br>In Bewegung.</h2>
+            <p class="rs-sh__sub">Zu jedem Programm gibt es einen Kurzfilm, dazu Erklärvideos, kurze Clips und eine&nbsp;Präsentation.</p>
           </header>
           <ul class="vid-arten">
-            <li><b>Werbespot</b> macht ein Produkt oder eine Dienstleistung sichtbar</li>
+            <li><b>Kurzfilm</b> zeigt ein Programm in unter 30 Sekunden</li>
             <li><b>Erklärvideo</b> zeigt Schritt für Schritt, wie etwas geht</li>
-            <li><b>Videoclip</b> im Hochformat für TikTok, Reels und Shorts</li>
-            <li><b>Präsentation</b> im Browser oder als Video</li>
+            <li><b>Videoclip</b> im Hochformat fürs Handy</li>
+            <li><b>Präsentation</b> läuft im Browser</li>
           </ul>
           <div class="vid-knoepfe">
             <a class="rs-btn rs-btn--primary rs-btn--md" href="videos/">Videos ansehen</a>
-            <a class="rs-btn rs-btn--secondary rs-btn--md" href="#kontakt" data-anfrage data-thema="Anfrage: Video oder Präsentation">Video anfragen</a>
           </div>
         </div>
           <div class="vid-reihe">
             <a class="vid-bild vid-bild--quer" href="videos/#werbespots">
-              <img src="programme/vtw-turnier/poster.jpg?v=20261023" alt="Standbild aus dem Werbespot der VTW Turnierplanung" width="1920" height="1080" loading="lazy">
-              <span class="vid-etikett">🎬 Werbespot</span></a>
+              <img src="programme/vtw-turnier/poster.jpg?v=s1" alt="Standbild aus dem Kurzfilm der VTW Turnierplanung" width="1920" height="1080" loading="lazy">
+              <span class="vid-etikett">🎬 Kurzfilm</span></a>
             <a class="vid-bild vid-bild--hoch" href="videos/#erklaervideo">
-              <img src="videos/linus-poster.jpg" alt="Standbild aus dem Erklärvideo mit Maskottchen Linus" width="1080" height="1920" loading="lazy">
+              <img src="videos/linus-poster.jpg?v=s1" alt="Standbild aus dem Erklärvideo mit Maskottchen Linus" width="1080" height="1920" loading="lazy">
               <span class="vid-etikett">🧑‍🏫 Erklärvideo</span></a>
             <a class="vid-bild vid-bild--hoch" href="videos/#clips">
               <img src="videos/clips/beauty-routine.jpg" alt="Standbild aus einem Clip für die Beauty Routine App" width="720" height="1280" loading="lazy">
@@ -460,154 +422,7 @@
   </section>
 
 
-  <!-- ===================================================================
-       6&nbsp;— CLAIM-BLOCK (Terracotta, erste von genau zwei farbigen Flächen)
-       Nur der Claim. Kein Fließtext, kein Button&nbsp;— Terracotta ist nie anklickbar.
-       =================================================================== -->
-  <section id="claim" class="rs-terra theme-terra">
-    <div class="rs-terra__in">
-      <p class="rs-claim rs-claim--xl rs-claim--stack">
-        <span class="rs-claim__part">Kaufen<span class="rs-claim__dot">.</span></span><span
-              class="rs-claim__part">Mieten<span class="rs-claim__dot">.</span></span><span
-              class="rs-claim__part">Oder machen lassen<span class="rs-claim__dot">.</span></span>
-      </p>
-    </div>
-  </section>
-
-
-  <!-- ===================================================================
-       7&nbsp;— MACHEN LASSEN
-       ---------------------------------------------------------------
-       Seit 21.08.2026 der wichtigste Abschnitt der Seite: Ablauf, Richtpreise und
-       Dauer. Preise sind aus dem tatsaechlichen Aufwand frueherer Programme
-       gerechnet (siehe Was-ist-meine-Arbeit-wert_2026-08-21.html).
-       ACHTUNG: Hier darf NIE ein Kaufknopf stehen. Bestellt wird ueber Anfrage und
-       Angebot&nbsp;— sonst wird die Seite ein Fernabsatz-Shop und braucht AGB,
-       Widerrufsbelehrung und den Knopf "zahlungspflichtig bestellen".
-       =================================================================== -->
-  <section id="custom" class="cs-sec cs-sec--raised">
-    <div class="u-container">
-      <!-- Umbau 15.10.2026 (Robert: „schöner formatieren, zu unübersichtlich“): oben die Angebote
-           samt „Fertiges anpassen“, darunter der Ablauf und die Kleinigkeiten. Bewusst KEIN Kaufknopf. -->
-      <div class="kachel ang">
-        <div class="ang-kopf">
-          <header class="rs-sh" style="margin-bottom:0">
-            <p class="rs-sh__eyebrow"><span class="rs-sh__rule" aria-hidden="true"></span>Machen lassen</p>
-            <h2 class="rs-sh__title">Du brauchst etwas Eigenes?</h2>
-            <p class="rs-sh__sub">Beschreib mir dein Problem in ein paar Sätzen&nbsp;— ich sage dir ehrlich,
-              ob sich ein Programm dafür lohnt und was es kostet.</p>
-          </header>
-          <div class="ang-aktion">
-            <a class="rs-btn rs-btn--primary rs-btn--lg" href="#kontakt" data-anfrage data-thema="Projekt-Anfrage">Projekt anfragen</a>
-            <p class="rs-copy">
-              <span class="rs-copy__mail">info@robschman.at</span>
-              <button type="button" class="rs-copy__btn" data-kopieren="info@robschman.at"
-                    aria-label="info@robschman.at in die Zwischenablage kopieren">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                   stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M9 11a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2z"/>
-                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
-              </svg>
-              <span class="rs-copy__label">Kopieren</span>
-            </button>
-            </p>
-          </div>
-        </div>
-
-        <!-- Die vier Angebote nebeneinander, gleich hoch. Richtwerte, kein Kaufknopf (Entscheidung 21.08.2026). -->
-        <div class="ang-preise">
-          <article class="ang-preis ang-preis--tipp">
-            <p class="ang-preis__art">Fertiges anpassen</p>
-            <p class="ang-preis__text">Eines der Programme oben passt fast? Ich baue es auf dich um&nbsp;— deutlich günstiger und schneller als etwas ganz Neues.</p>
-            <p class="ang-preis__dauer"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>schnellster Weg</p>
-          </article>
-          <article class="ang-preis">
-            <p class="ang-preis__art">Kleines Programm</p>
-            <p class="ang-preis__text">Ein Werkzeug für eine einzelne Aufgabe. Etwa eine Liste, die immer griffbereit ist, oder ein Helfer, der eine lästige Handarbeit abnimmt.</p>
-            <p class="ang-preis__dauer"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>1 bis 2 Wochen</p>
-          </article>
-          <article class="ang-preis">
-            <p class="ang-preis__art">Mittleres Programm</p>
-            <p class="ang-preis__text">Mehrere Ansichten, eigene Daten, Auswertungen. Etwas, mit dem regelmäßig gearbeitet wird.</p>
-            <p class="ang-preis__dauer"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>3 bis 4 Wochen</p>
-          </article>
-          <article class="ang-preis">
-            <p class="ang-preis__art">Größeres Programm</p>
-            <p class="ang-preis__text">Mehrere Geräte greifen gleichzeitig zu, Daten werden verwaltet und ausgewertet&nbsp;— wie die Turnierplanung oben.</p>
-            <p class="ang-preis__dauer"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>6 bis 10 Wochen</p>
-          </article>
-        </div>
-        <p class="ang-kleiner"><b>Es geht auch kleiner:</b> Brauchst du nur eine Kleinigkeit&nbsp;— für dich allein oder für deinen Verein&nbsp;—, dann frag trotzdem.</p>
-
-        <!-- Ablauf als Zeitleiste -->
-        <h3 class="ang-titel">So läuft es ab</h3>
-        <ol class="ang-ablauf">
-          <li><span class="ang-ablauf__nr">1</span><b>Du schreibst mir</b><span>Ein paar Sätze zu deinem Problem genügen. Eine fertige Idee brauchst du nicht.</span></li>
-          <li><span class="ang-ablauf__nr">2</span><b>Wir reden darüber</b><span>Kostenlos und unverbindlich. Wenn sich ein Programm nicht lohnt, sage ich dir das.</span></li>
-          <li><span class="ang-ablauf__nr">3</span><b>Du bekommst ein Angebot</b><span>Schriftlich und mit festem Termin. Erst wenn du zustimmst, fange ich an.</span></li>
-          <li><span class="ang-ablauf__nr">4</span><b>Du bekommst dein Programm</b><span>Eingerichtet und erklärt. Rechnung kommt danach.</span></li>
-        </ol>
-
-        <!-- Gut zu wissen: kurz, drei Punkte -->
-        <div class="ang-infos">
-          <div class="ang-info"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01"/><path d="M7 16.5h.01"/></svg><div><b>Server nötig? Tageweise mietbar.</b><span>Manche Programme brauchen einen Platz im Netz, damit mehrere Geräte gleichzeitig zugreifen&nbsp;— den mietest du bei mir, auch nur für die Tage, an denen du ihn brauchst. Oder du bringst deinen eigenen mit.</span></div></div>
-          <div class="ang-info"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8"/><path d="M12 16v4"/></svg><div><b>Mac oder Windows? Beides.</b><span>Am liebsten so, dass es einfach im Browser läuft&nbsp;— dann muss nichts installiert werden. Ein Programm zum Installieren geht auch, für Mac und Windows.</span></div></div>
-          <div class="ang-info"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg><div><b>Nach der Übergabe: kein Abo.</b><span>Fehler, die von Anfang an drin waren, behebe ich kostenlos. Spätere Änderungswünsche nach Aufwand. Laufende Kosten nur, wenn du welche willst.</span></div></div>
-        </div>
-
-        <p class="cs-preis-fein">
-          Derzeit nehme ich keine neuen Aufträge an.
-        </p>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ===================================================================
-       8&nbsp;— WUNSCH-BLOCK
-       =================================================================== -->
-  <section id="wunsch" class="cs-sec">
-    <div class="u-container">
-      <div class="cs-wish">
-        <svg class="cs-wish__icon" width="26" height="26" viewBox="0 0 24 24" fill="none"
-             stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
-             aria-hidden="true">
-          <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/>
-          <path d="M9 18h6"/><path d="M10 22h4"/>
-        </svg>
-        <div>
-          <h2 class="cs-wish__title">Dir fehlt ein Programm?</h2>
-          <p class="cs-wish__text">
-            Sag mir, was es können soll. Auch halbfertige Ideen sind willkommen.
-          </p>
-        </div>
-        <div class="cs-wish__cta">
-          <a class="rs-btn rs-btn--secondary rs-btn--lg"
-             href="#kontakt" data-anfrage data-thema="Mein Wunsch">Wunsch äußern</a>
-          <p class="rs-copy">
-            <span class="rs-copy__mail">info@robschman.at</span>
-            <button type="button" class="rs-copy__btn" data-kopieren="info@robschman.at"
-                    aria-label="info@robschman.at in die Zwischenablage kopieren">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                   stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M9 11a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2z"/>
-                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
-              </svg>
-              <span class="rs-copy__label">Kopieren</span>
-            </button>
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ===================================================================
-       9&nbsp;— ÜBER MICH (seit 21.10.2026 dunkle Karte wie die Schaufenster)
-       =================================================================== -->
   <section id="ueber" class="cs-sec cs-sec--raised">
-    <!-- Neu 21.10.2026 (Robert: „passend zur Serie, schöner“): dunkle Karte wie die Programm-Schaufenster,
-         Text unverändert, nur gegliedert. Porträt = eigene Kopie in assets/img (nicht projektübergreifend verlinken). -->
     <div class="u-container">
       <header class="rs-sh">
         <p class="rs-sh__eyebrow"><span class="rs-sh__rule" aria-hidden="true"></span>Über mich</p>
@@ -630,22 +445,20 @@
             umsetzen konnte ich es erst, seit mir <b>KI die Werkzeuge</b> dafür in die Hand gibt.
           </p>
           <p>
-            Seitdem baue ich kleine Programme, die im Alltag wirklich etwas abnehmen: für Vereine,
-            kleine Betriebe und Privatpersonen. Mehrere davon sind heute im Einsatz.
+            Seitdem schreibe ich kleine Programme, die im Alltag wirklich etwas abnehmen. Mehrere davon sind heute im&nbsp;Einsatz.
           </p>
 
           <div class="cs-ich__kacheln">
             <div class="cs-ich__kachel">
               <h3>Warum klein?</h3>
               <p>Weil kleine Programme oft am meisten bringen. Ein Werkzeug, das einer Person, einem Verein
-                oder einer Praxis eine lästige Arbeit abnimmt, verändert im Alltag mehr als ein großes
+                eine lästige Arbeit abnimmt, verändert im Alltag mehr als ein großes
                 Projekt, an dem man ein Jahr baut.</p>
             </div>
             <div class="cs-ich__kachel">
               <h3>Aus eigener Erfahrung</h3>
               <p>Vieles entsteht, weil ich es selbst brauche&nbsp;— meine eigene Buchhaltung läuft über ein
-                Programm, das ich mir dafür gebaut habe. Ich führe selbst einen kleinen Betrieb. Die
-                Probleme meiner Kunden kenne ich also nicht aus Erzählungen.</p>
+                Programm, das ich mir dafür gebaut&nbsp;habe.</p>
             </div>
           </div>
 
@@ -656,7 +469,7 @@
           </blockquote>
 
           <p>
-            Daneben arbeite ich als Personal Trainer und baue Websites. Sport ist mein Ausgleich zum
+            Daneben arbeite ich als Personal Trainer. Sport ist mein Ausgleich zum
             Schreibtisch: Volleyball und Pickleball im Verein&nbsp;— daher kommt auch die Turnierverwaltung
             weiter oben. Sonst findet man mich mit dem Hund unterwegs, im Garten oder beim Werken
             zu Hause.
@@ -671,105 +484,15 @@
   </section>
 
 
-  <!-- ===================================================================
-       10&nbsp;— KONTAKT
-       Bewusst schwarz: nur so darf der wichtigste Button der Seite grün sein.
-       Kein Formular, kein Newsletter, kein fremder Dienst&nbsp;— nur eine Adresse.
-       =================================================================== -->
-  <section id="kontakt" class="cs-sec">
-    <!-- Neu 21.10.2026: zwei Spalten wie die Schaufenster – links der Ablauf und die Adresse, rechts das Formular
-         (am Handy zuerst das Formular). Formular, Felder und IDs unverändert (js/script.js braucht sie).
-         Kein fremder Formulardienst, kein Newsletter – das Formular schickt an anfrage-robschman.php. -->
-    <div class="u-container">
-      <header class="rs-sh">
-        <p class="rs-sh__eyebrow"><span class="rs-sh__rule" aria-hidden="true"></span>Kontakt</p>
-        <h2 class="rs-sh__title">Schreib mir, was du brauchst</h2>
-        <p class="rs-sh__sub">
-          Kurz ausfüllen und abschicken&nbsp;— die Anfrage kommt direkt bei mir im
-          Postfach an. Kein fremder Formulardienst, kein Newsletter,
-          keine Weitergabe deiner Adresse.
-        </p>
-      </header>
-
-      <div class="cs-kontakt">
-        <div class="cs-kontakt__formular">
-          <p class="cs-kontakt__titel">Deine Anfrage</p>
-        <form id="form-anfrage" class="rs-form" method="post"
-              action="https://webwerkstube.at/anfrage-robschman.php" novalidate>
-          <div class="rs-form__feld">
-            <label for="f-name">Dein Name</label>
-            <input id="f-name" name="name" type="text" required
-                   autocomplete="name" placeholder="Max Mustermann">
-          </div>
-          <div class="rs-form__feld">
-            <label for="f-mail">E-Mail</label>
-            <input id="f-mail" name="email" type="email" required
-                   autocomplete="email" placeholder="max@beispiel.at">
-          </div>
-          <div class="rs-form__feld">
-            <label for="f-text">Was brauchst du?</label>
-            <textarea id="f-text" name="nachricht" required
-                      placeholder="Ich hätte gerne ein Programm, das mir die Belege sortiert …"></textarea>
-          </div>
-          <!-- Unsichtbares Feld gegen Automaten: Menschen sehen es nicht, Programme fuellen es aus. -->
-          <div class="rs-hp" aria-hidden="true">
-            <label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
-          </div>
-          <input type="hidden" name="t0" id="f-t0" value="">
-          <p class="rs-form__ds">Deine Angaben kommen per E-Mail bei mir an und werden nirgends gespeichert.
-            Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
-          <button type="submit" class="rs-btn rs-btn--primary rs-btn--lg">Anfrage absenden</button>
-          <p class="rs-form__hinweis" id="hinweis-anfrage" role="status" aria-live="polite"></p>
-        </form>
-        </div>
-
-        <div class="cs-kontakt__weg">
-          <p class="cs-kontakt__titel">So geht's weiter</p>
-          <ol class="cs-kontakt__schritte">
-            <li><span>1</span><div><b>Du schreibst kurz, worum es geht.</b> Ein paar Sätze reichen&nbsp;— was dich nervt, was es können soll.</div></li>
-            <li><span>2</span><div><b>Ich melde mich.</b> Innerhalb von 24&nbsp;Stunden an Werktagen.</div></li>
-            <li><span>3</span><div><b>Wir schauen, was passt:</b> kaufen, mieten oder etwas Eigenes machen lassen.</div></li>
-          </ol>
-
-          <div class="cs-kontakt__direkt">
-            <p class="cs-kontakt__oder">Lieber direkt per E-Mail?</p>
-            <a class="cs-contact__mail" href="mailto:info@robschman.at">info@robschman.at</a>
-            <div class="cs-kontakt__knoepfe">
-              <a class="rs-btn rs-btn--primary rs-btn--md"
-                 href="mailto:info@robschman.at?subject=Anfrage%20%C3%BCber%20robschman.at">E-Mail schreiben</a>
-              <button type="button" class="rs-copy__btn" data-kopieren="info@robschman.at"
-                    aria-label="info@robschman.at in die Zwischenablage kopieren">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                 stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M9 11a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2z"/>
-              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
-            </svg>
-            <span class="rs-copy__label">Adresse kopieren</span>
-          </button>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </div>
-  </section>
-
-</main>
+  </main>
 
 
-<!-- =====================================================================
-     11&nbsp;— FUSSZEILE
-     ===================================================================== -->
 <footer class="rs-footer">
   <div class="rs-footer__in">
 
     <div>
       <span class="rs-wm rs-wm--md">robschman<span class="rs-wm__dot" aria-hidden="true">_</span><span class="rs-wm__sub">programming</span></span>
-      <p class="rs-claim rs-claim--sm rs-footer__claim">
-        <span class="rs-claim__part">Kaufen<span class="rs-claim__dot">.</span></span><span
-              class="rs-claim__part">Mieten<span class="rs-claim__dot">.</span></span><span
-              class="rs-claim__part">Oder machen lassen<span class="rs-claim__dot">.</span></span>
-      </p>
+      <p class="rs-claim rs-claim--sm rs-footer__claim"><span class="rs-claim__part">Ausgedacht<span class="rs-claim__dot">.</span></span><span class="rs-claim__part">Gebaut<span class="rs-claim__dot">.</span></span><span class="rs-claim__part">Im Einsatz<span class="rs-claim__dot">.</span></span></p>
       <a class="rs-footer__mail" href="mailto:info@robschman.at">info@robschman.at</a>
     </div>
 
@@ -779,8 +502,6 @@
         <ul class="rs-footer__list">
           <li><a class="rs-footer__link" href="impressum.html">Impressum &amp; Offenlegung</a></li>
           <li><a class="rs-footer__link" href="datenschutz.html">Datenschutzerklärung</a></li>
-          <li><a class="rs-footer__link" href="agb.html">AGB</a></li>
-          <li><a class="rs-footer__link" href="widerruf.html">Rücktrittsrecht</a></li>
         </ul>
       </div>
       <div>
@@ -792,7 +513,6 @@
       </div>
     </div>
 
-    <!-- Haftungs- und Abgrenzungshinweise: sichtbar, nicht kleingedruckt versteckt -->
     <div class="rs-footer__legal">
       <p class="rs-footer__fine">
         Der EÜH-Antragsassistent ist eine reine Ausfüll-Hilfe und ausdrücklich
@@ -801,9 +521,6 @@
       <p class="rs-footer__fine">
         US Aktien Screener und Belegro sind Werkzeuge zur eigenen Recherche und Aufbereitung —
         <strong>keine Anlage- und keine Steuerberatung</strong>.
-      </p>
-      <p class="rs-footer__fine">
-        Kleinunternehmer gemäß § 6 Abs. 1 Z 27 UStG&nbsp;— es wird keine Umsatzsteuer ausgewiesen.
       </p>
       <p class="rs-footer__fine">
         Texte, Grafiken und Filme auf dieser Website mit KI-Unterstützung erstellt&nbsp;— die gezeigten Programme und ihre Bildschirme sind echt.
@@ -889,28 +606,10 @@
 </section>
 </footer>
 
-<!-- Meldung „Adresse kopiert" für Screenreader (für das Auge steht sie am Button) -->
 <p id="kopier-meldung" class="u-nur-vorlesen" role="status" aria-live="polite"></p>
 
-<script src="js/script.js?v=20261216"></script>
+<script src="js/script.js?v=20261216s"></script>
 
-<!-- =====================================================================
-     BESUCHERZAEHLER - Cloudflare Web Analytics
-     ---------------------------------------------------------------------
-     Cookielos, speichert keine IP-Adresse, erstellt keine Nutzerprofile.
-     Deshalb braucht es dafuer kein Cookie-Fenster.
-
-     AKTIV seit 18.08.2026.
-
-     Zaehler und Datenschutzerklaerung gehoeren zusammen: Wird der Zaehler
-     hier abgeschaltet, muss in datenschutz.html wieder stehen, dass keine
-     Statistik gefuehrt wird - und umgekehrt.
-
-     ACHTUNG fuer spaeter: In einem HTML-Kommentar darf NIE die
-     Zeichenfolge aus Bindestrich-Bindestrich-Groesserzeichen vorkommen.
-     Sie beendet den Kommentar sofort, und der Rest erscheint als Text
-     auf der Seite. Genau das ist hier einmal passiert.
-     ===================================================================== -->
 <script type="module" defer src="https://static.cloudflareinsights.com/beacon.min.js"
         data-cf-beacon='{"token": "5c43804ceb444304ab5ea60411db335f"}'></script>
 
